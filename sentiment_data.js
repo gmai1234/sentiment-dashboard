@@ -1,5 +1,5 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-11-29T03:26:40Z",
+  "updated": "2026-11-29T18:58:29Z",
   "fear_greed": {
     "score": 24.9,
     "rating": "extreme fear",
