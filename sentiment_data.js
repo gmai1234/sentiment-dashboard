@@ -1,33 +1,33 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-11-30T03:54:07Z",
+  "updated": "2026-11-30T23:53:31Z",
   "fear_greed": {
-    "score": 24.9,
-    "rating": "extreme fear",
-    "timestamp": "2026-11-27T23:59:59+00:00",
-    "previous_close": 15.6,
-    "previous_1_week": 18.6,
-    "previous_1_month": 32.9,
-    "previous_1_year": 17.7,
+    "score": 29.1,
+    "rating": "fear",
+    "timestamp": "2026-11-30T23:03:33+00:00",
+    "previous_close": 24.9,
+    "previous_1_week": 14.9,
+    "previous_1_month": 26.3,
+    "previous_1_year": 21.8,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 8.2,
+        "score": 10.6,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 28.8,
+        "score": 29.2,
         "rating": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 29.6,
+        "score": 38,
         "rating": "fear"
       },
       {
         "name": "Put/Call Options",
-        "score": 19,
-        "rating": "extreme fear"
+        "score": 33.2,
+        "rating": "fear"
       },
       {
         "name": "Market Volatility (VIX)",
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 19.2,
+        "score": 20,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 19.4,
+        "score": 22.6,
         "rating": "extreme fear"
       }
     ],
     "history": [
-      {
-        "date": "2026-07-27",
-        "score": 38.2,
-        "rating": "fear"
-      },
       {
         "date": "2026-07-28",
         "score": 37.1,
@@ -488,13 +483,18 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-27",
-        "score": 24.9,
-        "rating": "extreme fear"
+        "score": 29.5,
+        "rating": "fear"
       },
       {
-        "date": "2026-11-27",
-        "score": 24.9,
-        "rating": "extreme fear"
+        "date": "2026-11-30",
+        "score": 29.1,
+        "rating": "fear"
+      },
+      {
+        "date": "2026-11-30",
+        "score": 29.1,
+        "rating": "fear"
       }
     ]
   },
