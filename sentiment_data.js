@@ -1,13 +1,13 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-11-30T23:53:31Z",
+  "updated": "2026-12-01T11:25:58Z",
   "fear_greed": {
-    "score": 29.1,
+    "score": 28.8,
     "rating": "fear",
-    "timestamp": "2026-11-30T23:03:33+00:00",
-    "previous_close": 24.9,
-    "previous_1_week": 14.9,
+    "timestamp": "2026-12-01T10:47:46+00:00",
+    "previous_close": 29.1,
+    "previous_1_week": 11.0,
     "previous_1_month": 26.3,
-    "previous_1_year": 21.8,
+    "previous_1_year": 22.1,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
@@ -36,7 +36,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 20,
+        "score": 19.8,
         "rating": "extreme fear"
       },
       {
@@ -46,11 +46,6 @@ window.SENTIMENT_DATA = {
       }
     ],
     "history": [
-      {
-        "date": "2026-07-28",
-        "score": 37.1,
-        "rating": "fear"
-      },
       {
         "date": "2026-07-29",
         "score": 25.6,
@@ -488,12 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-30",
-        "score": 29.1,
+        "score": 28.8,
         "rating": "fear"
       },
       {
-        "date": "2026-11-30",
-        "score": 29.1,
+        "date": "2026-12-01",
+        "score": 28.8,
+        "rating": "fear"
+      },
+      {
+        "date": "2026-12-01",
+        "score": 28.8,
         "rating": "fear"
       }
     ]
@@ -507,15 +507,6 @@ window.SENTIMENT_DATA = {
       "spread": -8.3
     },
     "history": [
-      {
-        "date": "2026-07-01",
-        "bullish": 31.0,
-        "neutral": 26.0,
-        "bearish": 42.0,
-        "spread": -11.0,
-        "bull_avg": 31.0,
-        "bear_avg": 42.0
-      },
       {
         "date": "2026-07-08",
         "bullish": 36.0,
