@@ -1,9 +1,9 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-02T08:25:48Z",
+  "updated": "2026-12-02T17:58:21Z",
   "fear_greed": {
-    "score": 34.9,
+    "score": 32.7,
     "rating": "fear",
-    "timestamp": "2026-12-02T01:00:00+00:00",
+    "timestamp": "2026-12-02T17:56:30+00:00",
     "previous_close": 35.0,
     "previous_1_week": 20.9,
     "previous_1_month": 19.4,
@@ -11,7 +11,7 @@ window.SENTIMENT_DATA = {
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 12.2,
+        "score": 13.2,
         "rating": "extreme fear"
       },
       {
@@ -21,13 +21,13 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Stock Price Breadth",
-        "score": 43.6,
-        "rating": "fear"
+        "score": 49.2,
+        "rating": "neutral"
       },
       {
         "name": "Put/Call Options",
-        "score": 38.8,
-        "rating": "fear"
+        "score": 54.8,
+        "rating": "neutral"
       },
       {
         "name": "Market Volatility (VIX)",
@@ -36,12 +36,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 31.2,
-        "rating": "fear"
+        "score": 4.2,
+        "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 37.6,
+        "score": 27.6,
         "rating": "fear"
       }
     ],
@@ -483,17 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-01",
-        "score": 30.8,
+        "score": 32.5,
         "rating": "fear"
       },
       {
         "date": "2026-12-02",
-        "score": 30.8,
+        "score": 32.8,
         "rating": "fear"
       },
       {
         "date": "2026-12-02",
-        "score": 34.9,
+        "score": 32.7,
         "rating": "fear"
       }
     ]
