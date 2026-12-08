@@ -1,13 +1,13 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-08T00:16:45Z",
+  "updated": "2026-12-08T07:59:21Z",
   "fear_greed": {
     "score": 32.0,
     "rating": "fear",
-    "timestamp": "2026-12-07T23:59:50+00:00",
-    "previous_close": 39.8,
-    "previous_1_week": 30.0,
+    "timestamp": "2026-12-08T01:00:00+00:00",
+    "previous_close": 32.0,
+    "previous_1_week": 32.5,
     "previous_1_month": 24.4,
-    "previous_1_year": 38.1,
+    "previous_1_year": 40.8,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
@@ -46,11 +46,6 @@ window.SENTIMENT_DATA = {
       }
     ],
     "history": [
-      {
-        "date": "2026-08-04",
-        "score": 59.0,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-05",
         "score": 60.2,
@@ -492,7 +487,12 @@ window.SENTIMENT_DATA = {
         "rating": "fear"
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
+        "score": 32.0,
+        "rating": "fear"
+      },
+      {
+        "date": "2026-12-08",
         "score": 32.0,
         "rating": "fear"
       }
@@ -507,15 +507,6 @@ window.SENTIMENT_DATA = {
       "spread": 8.0
     },
     "history": [
-      {
-        "date": "2026-07-08",
-        "bullish": 36.0,
-        "neutral": 26.0,
-        "bearish": 37.0,
-        "spread": -1.0,
-        "bull_avg": 36.0,
-        "bear_avg": 37.0
-      },
       {
         "date": "2026-07-15",
         "bullish": 45.0,
