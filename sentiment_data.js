@@ -1,13 +1,13 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-11T04:05:31Z",
+  "updated": "2026-12-11T11:53:32Z",
   "fear_greed": {
     "score": 24.1,
     "rating": "extreme fear",
-    "timestamp": "2026-12-10T23:59:49+00:00",
-    "previous_close": 28.8,
-    "previous_1_week": 41.9,
-    "previous_1_month": 37.4,
-    "previous_1_year": 36.4,
+    "timestamp": "2026-12-11T11:37:31+00:00",
+    "previous_close": 24.1,
+    "previous_1_week": 33.7,
+    "previous_1_month": 35.9,
+    "previous_1_year": 43.7,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
@@ -36,7 +36,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 5.6,
+        "score": 5.4,
         "rating": "extreme fear"
       },
       {
@@ -46,11 +46,6 @@ window.SENTIMENT_DATA = {
       }
     ],
     "history": [
-      {
-        "date": "2026-08-07",
-        "score": 65.1,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-10",
         "score": 64.4,
@@ -492,7 +487,12 @@ window.SENTIMENT_DATA = {
         "rating": "extreme fear"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
+        "score": 24.1,
+        "rating": "extreme fear"
+      },
+      {
+        "date": "2026-12-11",
         "score": 24.1,
         "rating": "extreme fear"
       }
