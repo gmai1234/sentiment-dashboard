@@ -1,13 +1,13 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-14T02:18:24Z",
+  "updated": "2026-12-14T10:24:16Z",
   "fear_greed": {
     "score": 24.5,
     "rating": "extreme fear",
-    "timestamp": "2026-12-11T23:59:50+00:00",
-    "previous_close": 24.1,
-    "previous_1_week": 33.7,
-    "previous_1_month": 35.9,
-    "previous_1_year": 43.7,
+    "timestamp": "2026-12-14T10:06:01+00:00",
+    "previous_close": 24.5,
+    "previous_1_week": 31.3,
+    "previous_1_month": 37.4,
+    "previous_1_year": 39.3,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
@@ -46,11 +46,6 @@ window.SENTIMENT_DATA = {
       }
     ],
     "history": [
-      {
-        "date": "2026-08-10",
-        "score": 64.4,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-11",
         "score": 60.1,
@@ -492,7 +487,12 @@ window.SENTIMENT_DATA = {
         "rating": "extreme fear"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-14",
+        "score": 24.5,
+        "rating": "extreme fear"
+      },
+      {
+        "date": "2026-12-14",
         "score": 24.5,
         "rating": "extreme fear"
       }
