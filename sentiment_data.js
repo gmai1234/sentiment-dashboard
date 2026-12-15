@@ -1,32 +1,32 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-14T10:24:16Z",
+  "updated": "2026-12-15T08:13:28Z",
   "fear_greed": {
-    "score": 24.5,
+    "score": 23.9,
     "rating": "extreme fear",
-    "timestamp": "2026-12-14T10:06:01+00:00",
-    "previous_close": 24.5,
-    "previous_1_week": 31.3,
+    "timestamp": "2026-12-15T01:00:00+00:00",
+    "previous_close": 23.9,
+    "previous_1_week": 29.3,
     "previous_1_month": 37.4,
-    "previous_1_year": 39.3,
+    "previous_1_year": 49.3,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 2.4,
+        "score": 1.4,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 32.2,
+        "score": 33.8,
         "rating": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 53.4,
+        "score": 49.4,
         "rating": "neutral"
       },
       {
         "name": "Put/Call Options",
-        "score": 17.4,
+        "score": 19.2,
         "rating": "extreme fear"
       },
       {
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 9.6,
+        "score": 5.4,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 6.2,
+        "score": 8.4,
         "rating": "extreme fear"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-11",
-        "score": 60.1,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-12",
         "score": 61.7,
@@ -483,17 +478,22 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-11",
-        "score": 24.5,
-        "rating": "extreme fear"
+        "score": 27.8,
+        "rating": "fear"
       },
       {
         "date": "2026-12-14",
-        "score": 24.5,
+        "score": 23.9,
         "rating": "extreme fear"
       },
       {
-        "date": "2026-12-14",
-        "score": 24.5,
+        "date": "2026-12-15",
+        "score": 23.9,
+        "rating": "extreme fear"
+      },
+      {
+        "date": "2026-12-15",
+        "score": 23.9,
         "rating": "extreme fear"
       }
     ]
@@ -507,15 +507,6 @@ window.SENTIMENT_DATA = {
       "spread": 5.7
     },
     "history": [
-      {
-        "date": "2026-07-15",
-        "bullish": 45.0,
-        "neutral": 22.0,
-        "bearish": 33.0,
-        "spread": 12.0,
-        "bull_avg": 45.0,
-        "bear_avg": 33.0
-      },
       {
         "date": "2026-07-22",
         "bullish": 30.0,
