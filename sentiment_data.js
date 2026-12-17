@@ -1,9 +1,9 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-16T20:07:51Z",
+  "updated": "2026-12-17T02:57:42Z",
   "fear_greed": {
     "score": 22.6,
     "rating": "extreme fear",
-    "timestamp": "2026-12-16T20:05:27+00:00",
+    "timestamp": "2026-12-16T23:59:53+00:00",
     "previous_close": 22.1,
     "previous_1_week": 27.9,
     "previous_1_month": 31.1,
@@ -26,7 +26,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Put/Call Options",
-        "score": 8.8,
+        "score": 9,
         "rating": "extreme fear"
       },
       {
@@ -36,12 +36,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 10.4,
+        "score": 10.6,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 14.4,
+        "score": 13.4,
         "rating": "extreme fear"
       }
     ],
@@ -488,7 +488,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-16",
-        "score": 22.7,
+        "score": 22.6,
         "rating": "extreme fear"
       },
       {
