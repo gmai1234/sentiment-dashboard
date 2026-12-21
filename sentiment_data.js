@@ -1,32 +1,32 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-21T01:47:00Z",
+  "updated": "2026-12-21T20:01:09Z",
   "fear_greed": {
-    "score": 40.4,
+    "score": 39.9,
     "rating": "fear",
-    "timestamp": "2026-12-18T23:59:51+00:00",
-    "previous_close": 32.0,
-    "previous_1_week": 27.8,
-    "previous_1_month": 29.9,
-    "previous_1_year": 42.4,
+    "timestamp": "2026-12-21T19:58:32+00:00",
+    "previous_close": 38.6,
+    "previous_1_week": 25.8,
+    "previous_1_month": 18.6,
+    "previous_1_year": 44.2,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 14,
+        "score": 14.8,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 41.8,
+        "score": 42.8,
         "rating": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 41.8,
-        "rating": "fear"
+        "score": 45.6,
+        "rating": "neutral"
       },
       {
         "name": "Put/Call Options",
-        "score": 28.4,
+        "score": 44.4,
         "rating": "fear"
       },
       {
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 13.4,
+        "score": 1,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 93.6,
+        "score": 80.8,
         "rating": "extreme greed"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-17",
-        "score": 59.1,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-18",
         "score": 54.6,
@@ -488,12 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-18",
-        "score": 40.4,
+        "score": 44.5,
         "rating": "fear"
       },
       {
-        "date": "2026-12-18",
-        "score": 40.4,
+        "date": "2026-12-21",
+        "score": 39.9,
+        "rating": "fear"
+      },
+      {
+        "date": "2026-12-21",
+        "score": 39.9,
         "rating": "fear"
       }
     ]
