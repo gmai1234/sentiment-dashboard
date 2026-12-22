@@ -1,9 +1,9 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-21T20:01:09Z",
+  "updated": "2026-12-22T03:39:27Z",
   "fear_greed": {
-    "score": 39.9,
+    "score": 40.1,
     "rating": "fear",
-    "timestamp": "2026-12-21T19:58:32+00:00",
+    "timestamp": "2026-12-21T23:59:53+00:00",
     "previous_close": 38.6,
     "previous_1_week": 25.8,
     "previous_1_month": 18.6,
@@ -11,7 +11,7 @@ window.SENTIMENT_DATA = {
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 14.8,
+        "score": 15.6,
         "rating": "extreme fear"
       },
       {
@@ -21,12 +21,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Stock Price Breadth",
-        "score": 45.6,
+        "score": 45.2,
         "rating": "neutral"
       },
       {
         "name": "Put/Call Options",
-        "score": 44.4,
+        "score": 43.6,
         "rating": "fear"
       },
       {
@@ -41,7 +41,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Safe Haven Demand",
-        "score": 80.8,
+        "score": 82.8,
         "rating": "extreme greed"
       }
     ],
@@ -288,32 +288,32 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-10-26",
-        "score": 29.8,
-        "rating": "fear"
+        "score": 21.0,
+        "rating": "extreme fear"
       },
       {
         "date": "2026-10-27",
-        "score": 32.9,
+        "score": 31.2,
         "rating": "fear"
       },
       {
         "date": "2026-10-28",
-        "score": 34.4,
+        "score": 34.1,
         "rating": "fear"
       },
       {
         "date": "2026-10-29",
-        "score": 30.8,
+        "score": 30.3,
         "rating": "fear"
       },
       {
         "date": "2026-10-30",
-        "score": 26.3,
+        "score": 27.7,
         "rating": "fear"
       },
       {
         "date": "2026-11-02",
-        "score": 19.4,
+        "score": 19.5,
         "rating": "extreme fear"
       },
       {
@@ -323,7 +323,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-04",
-        "score": 34.2,
+        "score": 34.3,
         "rating": "fear"
       },
       {
@@ -338,22 +338,22 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-09",
-        "score": 31.5,
+        "score": 31.6,
         "rating": "fear"
       },
       {
         "date": "2026-11-10",
-        "score": 37.4,
+        "score": 37.5,
         "rating": "fear"
       },
       {
         "date": "2026-11-11",
-        "score": 35.9,
+        "score": 36,
         "rating": "fear"
       },
       {
         "date": "2026-11-12",
-        "score": 40.3,
+        "score": 40.5,
         "rating": "fear"
       },
       {
@@ -373,12 +373,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-18",
-        "score": 29.9,
+        "score": 30.0,
         "rating": "fear"
       },
       {
         "date": "2026-11-19",
-        "score": 15.9,
+        "score": 16.0,
         "rating": "extreme fear"
       },
       {
@@ -413,12 +413,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-30",
-        "score": 30.0,
+        "score": 30.1,
         "rating": "fear"
       },
       {
         "date": "2026-12-01",
-        "score": 32.5,
+        "score": 32.4,
         "rating": "fear"
       },
       {
@@ -428,7 +428,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-03",
-        "score": 41.9,
+        "score": 42,
         "rating": "fear"
       },
       {
@@ -438,7 +438,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-07",
-        "score": 31.3,
+        "score": 31.4,
         "rating": "fear"
       },
       {
@@ -453,12 +453,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-10",
-        "score": 24.5,
+        "score": 24.6,
         "rating": "extreme fear"
       },
       {
         "date": "2026-12-11",
-        "score": 27.8,
+        "score": 27.9,
         "rating": "fear"
       },
       {
@@ -473,7 +473,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-16",
-        "score": 28.2,
+        "score": 28.3,
         "rating": "fear"
       },
       {
@@ -488,12 +488,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-21",
-        "score": 39.9,
+        "score": 40.1,
         "rating": "fear"
       },
       {
         "date": "2026-12-21",
-        "score": 39.9,
+        "score": 40.1,
         "rating": "fear"
       }
     ]
