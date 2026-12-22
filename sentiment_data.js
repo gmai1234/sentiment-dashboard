@@ -1,33 +1,33 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-22T03:39:27Z",
+  "updated": "2026-12-22T17:48:59Z",
   "fear_greed": {
-    "score": 40.1,
+    "score": 42.6,
     "rating": "fear",
-    "timestamp": "2026-12-21T23:59:53+00:00",
-    "previous_close": 38.6,
-    "previous_1_week": 25.8,
+    "timestamp": "2026-12-22T17:44:38+00:00",
+    "previous_close": 40.1,
+    "previous_1_week": 24.0,
     "previous_1_month": 18.6,
-    "previous_1_year": 44.2,
+    "previous_1_year": 54.9,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 15.6,
+        "score": 13.6,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 42.8,
+        "score": 44.6,
         "rating": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 45.2,
+        "score": 48.8,
         "rating": "neutral"
       },
       {
         "name": "Put/Call Options",
-        "score": 43.6,
-        "rating": "fear"
+        "score": 52,
+        "rating": "neutral"
       },
       {
         "name": "Market Volatility (VIX)",
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 1,
+        "score": 10.2,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 82.8,
+        "score": 79,
         "rating": "extreme greed"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-18",
-        "score": 54.6,
-        "rating": "neutral"
-      },
       {
         "date": "2026-08-19",
         "score": 56.6,
@@ -288,32 +283,32 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-10-26",
-        "score": 21.0,
-        "rating": "extreme fear"
+        "score": 29.8,
+        "rating": "fear"
       },
       {
         "date": "2026-10-27",
-        "score": 31.2,
+        "score": 32.9,
         "rating": "fear"
       },
       {
         "date": "2026-10-28",
-        "score": 34.1,
+        "score": 34.4,
         "rating": "fear"
       },
       {
         "date": "2026-10-29",
-        "score": 30.3,
+        "score": 30.8,
         "rating": "fear"
       },
       {
         "date": "2026-10-30",
-        "score": 27.7,
+        "score": 26.3,
         "rating": "fear"
       },
       {
         "date": "2026-11-02",
-        "score": 19.5,
+        "score": 19.4,
         "rating": "extreme fear"
       },
       {
@@ -323,7 +318,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-04",
-        "score": 34.3,
+        "score": 34.2,
         "rating": "fear"
       },
       {
@@ -338,22 +333,22 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-09",
-        "score": 31.6,
+        "score": 31.5,
         "rating": "fear"
       },
       {
         "date": "2026-11-10",
-        "score": 37.5,
+        "score": 37.4,
         "rating": "fear"
       },
       {
         "date": "2026-11-11",
-        "score": 36,
+        "score": 35.9,
         "rating": "fear"
       },
       {
         "date": "2026-11-12",
-        "score": 40.5,
+        "score": 40.3,
         "rating": "fear"
       },
       {
@@ -373,12 +368,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-18",
-        "score": 30.0,
+        "score": 29.9,
         "rating": "fear"
       },
       {
         "date": "2026-11-19",
-        "score": 16.0,
+        "score": 15.9,
         "rating": "extreme fear"
       },
       {
@@ -413,12 +408,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-11-30",
-        "score": 30.1,
+        "score": 30.0,
         "rating": "fear"
       },
       {
         "date": "2026-12-01",
-        "score": 32.4,
+        "score": 32.5,
         "rating": "fear"
       },
       {
@@ -428,7 +423,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-03",
-        "score": 42,
+        "score": 41.9,
         "rating": "fear"
       },
       {
@@ -438,7 +433,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-07",
-        "score": 31.4,
+        "score": 31.3,
         "rating": "fear"
       },
       {
@@ -453,12 +448,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-10",
-        "score": 24.6,
+        "score": 24.5,
         "rating": "extreme fear"
       },
       {
         "date": "2026-12-11",
-        "score": 27.9,
+        "score": 27.8,
         "rating": "fear"
       },
       {
@@ -473,7 +468,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-16",
-        "score": 28.3,
+        "score": 28.2,
         "rating": "fear"
       },
       {
@@ -488,12 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-21",
-        "score": 40.1,
+        "score": 43.3,
         "rating": "fear"
       },
       {
-        "date": "2026-12-21",
-        "score": 40.1,
+        "date": "2026-12-22",
+        "score": 42.6,
+        "rating": "fear"
+      },
+      {
+        "date": "2026-12-22",
+        "score": 42.6,
         "rating": "fear"
       }
     ]
@@ -507,15 +507,6 @@ window.SENTIMENT_DATA = {
       "spread": -1.0
     },
     "history": [
-      {
-        "date": "2026-07-22",
-        "bullish": 30.0,
-        "neutral": 28.0,
-        "bearish": 42.0,
-        "spread": -13.0,
-        "bull_avg": 30.0,
-        "bear_avg": 42.0
-      },
       {
         "date": "2026-07-29",
         "bullish": 31.0,
