@@ -1,33 +1,33 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-23T03:02:10Z",
+  "updated": "2026-12-23T17:42:13Z",
   "fear_greed": {
-    "score": 44.1,
-    "rating": "fear",
-    "timestamp": "2026-12-22T23:59:53+00:00",
-    "previous_close": 40.1,
-    "previous_1_week": 24.0,
-    "previous_1_month": 18.6,
-    "previous_1_year": 54.9,
+    "score": 49.8,
+    "rating": "neutral",
+    "timestamp": "2026-12-23T17:39:44+00:00",
+    "previous_close": 44.1,
+    "previous_1_week": 28.2,
+    "previous_1_month": 14.9,
+    "previous_1_year": 58.6,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 14.2,
+        "score": 15.2,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 43.8,
-        "rating": "fear"
-      },
-      {
-        "name": "Stock Price Breadth",
-        "score": 49.4,
+        "score": 46.4,
         "rating": "neutral"
       },
       {
-        "name": "Put/Call Options",
-        "score": 56.2,
+        "name": "Stock Price Breadth",
+        "score": 56.6,
         "rating": "greed"
+      },
+      {
+        "name": "Put/Call Options",
+        "score": 79.8,
+        "rating": "extreme greed"
       },
       {
         "name": "Market Volatility (VIX)",
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 12.4,
+        "score": 13.2,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 82.8,
+        "score": 86.8,
         "rating": "extreme greed"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-19",
-        "score": 56.6,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-20",
         "score": 51.4,
@@ -488,13 +483,18 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-22",
-        "score": 44.1,
-        "rating": "fear"
+        "score": 48.9,
+        "rating": "neutral"
       },
       {
-        "date": "2026-12-22",
-        "score": 44.1,
-        "rating": "fear"
+        "date": "2026-12-23",
+        "score": 49.7,
+        "rating": "neutral"
+      },
+      {
+        "date": "2026-12-23",
+        "score": 49.7,
+        "rating": "neutral"
       }
     ]
   },
