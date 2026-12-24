@@ -1,33 +1,33 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-24T02:59:17Z",
+  "updated": "2026-12-24T17:30:35Z",
   "fear_greed": {
-    "score": 48.7,
+    "score": 54.5,
     "rating": "neutral",
-    "timestamp": "2026-12-23T23:59:41+00:00",
-    "previous_close": 44.1,
-    "previous_1_week": 28.2,
-    "previous_1_month": 14.9,
-    "previous_1_year": 58.6,
+    "timestamp": "2026-12-24T17:28:28+00:00",
+    "previous_close": 48.7,
+    "previous_1_week": 37.4,
+    "previous_1_month": 11.0,
+    "previous_1_year": 58.0,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 17.2,
+        "score": 18.4,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 46,
+        "score": 52.2,
         "rating": "neutral"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 57.4,
+        "score": 63.4,
         "rating": "greed"
       },
       {
         "name": "Put/Call Options",
-        "score": 70.6,
-        "rating": "greed"
+        "score": 99,
+        "rating": "extreme greed"
       },
       {
         "name": "Market Volatility (VIX)",
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 12.2,
+        "score": 15.2,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 87.8,
+        "score": 83,
         "rating": "extreme greed"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-20",
-        "score": 51.4,
-        "rating": "neutral"
-      },
       {
         "date": "2026-08-21",
         "score": 54.7,
@@ -488,23 +483,28 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-23",
-        "score": 48.7,
+        "score": 51.7,
         "rating": "neutral"
       },
       {
-        "date": "2026-12-23",
-        "score": 48.7,
+        "date": "2026-12-24",
+        "score": 54.5,
+        "rating": "neutral"
+      },
+      {
+        "date": "2026-12-24",
+        "score": 54.5,
         "rating": "neutral"
       }
     ]
   },
   "aaii": {
     "latest": {
-      "date": "2026-12-16",
-      "bullish": 39.2,
-      "neutral": 20.6,
-      "bearish": 40.2,
-      "spread": -1.0
+      "date": "2026-12-23",
+      "bullish": 41.5,
+      "neutral": 25.4,
+      "bearish": 33.2,
+      "spread": 8.3
     },
     "history": [
       {
@@ -695,6 +695,15 @@ window.SENTIMENT_DATA = {
         "spread": -1.0,
         "bull_avg": 39.0,
         "bear_avg": 40.0
+      },
+      {
+        "date": "2026-12-23",
+        "bullish": 42.0,
+        "neutral": 25.0,
+        "bearish": 33.0,
+        "spread": 8.0,
+        "bull_avg": 42.0,
+        "bear_avg": 33.0
       }
     ]
   },
