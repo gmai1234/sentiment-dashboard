@@ -1,9 +1,9 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-24T17:30:35Z",
+  "updated": "2026-12-25T02:52:20Z",
   "fear_greed": {
-    "score": 54.5,
+    "score": 54.3,
     "rating": "neutral",
-    "timestamp": "2026-12-24T17:28:28+00:00",
+    "timestamp": "2026-12-24T23:59:55+00:00",
     "previous_close": 48.7,
     "previous_1_week": 37.4,
     "previous_1_month": 11.0,
@@ -26,7 +26,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Put/Call Options",
-        "score": 99,
+        "score": 98,
         "rating": "extreme greed"
       },
       {
@@ -41,7 +41,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Safe Haven Demand",
-        "score": 83,
+        "score": 82.8,
         "rating": "extreme greed"
       }
     ],
@@ -488,12 +488,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-24",
-        "score": 54.5,
+        "score": 54.3,
         "rating": "neutral"
       },
       {
         "date": "2026-12-24",
-        "score": 54.5,
+        "score": 54.3,
         "rating": "neutral"
       }
     ]
