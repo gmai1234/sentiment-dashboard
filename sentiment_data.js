@@ -1,13 +1,13 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-28T02:37:07Z",
+  "updated": "2026-12-28T21:19:32Z",
   "fear_greed": {
-    "score": 54.3,
+    "score": 52.4,
     "rating": "neutral",
-    "timestamp": "2026-12-24T23:59:55+00:00",
-    "previous_close": 48.7,
-    "previous_1_week": 37.4,
-    "previous_1_month": 11.0,
-    "previous_1_year": 58.0,
+    "timestamp": "2026-12-28T21:08:31+00:00",
+    "previous_close": 54.3,
+    "previous_1_week": 43.3,
+    "previous_1_month": 29.5,
+    "previous_1_year": 54.9,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
@@ -16,17 +16,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Stock Price Strength",
-        "score": 52.2,
+        "score": 51.8,
         "rating": "neutral"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 63.4,
+        "score": 67.4,
         "rating": "greed"
       },
       {
         "name": "Put/Call Options",
-        "score": 98,
+        "score": 91.6,
         "rating": "extreme greed"
       },
       {
@@ -41,16 +41,11 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Safe Haven Demand",
-        "score": 82.8,
-        "rating": "extreme greed"
+        "score": 72.6,
+        "rating": "greed"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-21",
-        "score": 54.7,
-        "rating": "neutral"
-      },
       {
         "date": "2026-08-24",
         "score": 55.0,
@@ -488,12 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-24",
-        "score": 54.3,
+        "score": 52.4,
         "rating": "neutral"
       },
       {
-        "date": "2026-12-24",
-        "score": 54.3,
+        "date": "2026-12-28",
+        "score": 52.4,
+        "rating": "neutral"
+      },
+      {
+        "date": "2026-12-28",
+        "score": 52.4,
         "rating": "neutral"
       }
     ]
