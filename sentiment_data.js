@@ -1,9 +1,9 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-28T21:19:32Z",
+  "updated": "2026-12-29T04:31:43Z",
   "fear_greed": {
-    "score": 52.4,
+    "score": 52.3,
     "rating": "neutral",
-    "timestamp": "2026-12-28T21:08:31+00:00",
+    "timestamp": "2026-12-28T23:59:42+00:00",
     "previous_close": 54.3,
     "previous_1_week": 43.3,
     "previous_1_month": 29.5,
@@ -21,12 +21,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Stock Price Breadth",
-        "score": 67.4,
+        "score": 67.2,
         "rating": "greed"
       },
       {
         "name": "Put/Call Options",
-        "score": 91.6,
+        "score": 91.2,
         "rating": "extreme greed"
       },
       {
@@ -36,7 +36,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 15.2,
+        "score": 14.8,
         "rating": "extreme fear"
       },
       {
@@ -488,12 +488,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-28",
-        "score": 52.4,
+        "score": 52.3,
         "rating": "neutral"
       },
       {
         "date": "2026-12-28",
-        "score": 52.4,
+        "score": 52.3,
         "rating": "neutral"
       }
     ]
