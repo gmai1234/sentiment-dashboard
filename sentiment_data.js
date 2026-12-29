@@ -1,32 +1,32 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-29T04:31:43Z",
+  "updated": "2026-12-29T18:29:01Z",
   "fear_greed": {
-    "score": 52.3,
+    "score": 49.7,
     "rating": "neutral",
-    "timestamp": "2026-12-28T23:59:42+00:00",
-    "previous_close": 54.3,
-    "previous_1_week": 43.3,
+    "timestamp": "2026-12-29T18:28:04+00:00",
+    "previous_close": 52.3,
+    "previous_1_week": 48.9,
     "previous_1_month": 29.5,
-    "previous_1_year": 54.9,
+    "previous_1_year": 47.9,
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 18.4,
+        "score": 17.4,
         "rating": "extreme fear"
       },
       {
         "name": "Stock Price Strength",
-        "score": 51.8,
+        "score": 52.2,
         "rating": "neutral"
       },
       {
         "name": "Stock Price Breadth",
-        "score": 67.2,
+        "score": 73.6,
         "rating": "greed"
       },
       {
         "name": "Put/Call Options",
-        "score": 91.2,
+        "score": 88,
         "rating": "extreme greed"
       },
       {
@@ -36,21 +36,16 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 14.8,
+        "score": 16.6,
         "rating": "extreme fear"
       },
       {
         "name": "Safe Haven Demand",
-        "score": 72.6,
-        "rating": "greed"
+        "score": 50.6,
+        "rating": "neutral"
       }
     ],
     "history": [
-      {
-        "date": "2026-08-24",
-        "score": 55.0,
-        "rating": "neutral"
-      },
       {
         "date": "2026-08-25",
         "score": 59.6,
@@ -488,12 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-28",
-        "score": 52.3,
+        "score": 50.7,
         "rating": "neutral"
       },
       {
-        "date": "2026-12-28",
-        "score": 52.3,
+        "date": "2026-12-29",
+        "score": 49.8,
+        "rating": "neutral"
+      },
+      {
+        "date": "2026-12-29",
+        "score": 49.8,
         "rating": "neutral"
       }
     ]
@@ -507,15 +507,6 @@ window.SENTIMENT_DATA = {
       "spread": 8.3
     },
     "history": [
-      {
-        "date": "2026-07-29",
-        "bullish": 31.0,
-        "neutral": 27.0,
-        "bearish": 42.0,
-        "spread": -11.0,
-        "bull_avg": 31.0,
-        "bear_avg": 42.0
-      },
       {
         "date": "2026-08-05",
         "bullish": 37.0,
