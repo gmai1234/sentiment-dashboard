@@ -1,9 +1,9 @@
 window.SENTIMENT_DATA = {
-  "updated": "2026-12-29T18:29:01Z",
+  "updated": "2026-12-30T03:12:54Z",
   "fear_greed": {
-    "score": 49.7,
+    "score": 49.2,
     "rating": "neutral",
-    "timestamp": "2026-12-29T18:28:04+00:00",
+    "timestamp": "2026-12-29T23:59:46+00:00",
     "previous_close": 52.3,
     "previous_1_week": 48.9,
     "previous_1_month": 29.5,
@@ -11,7 +11,7 @@ window.SENTIMENT_DATA = {
     "sub_indicators": [
       {
         "name": "Market Momentum (S&P 500)",
-        "score": 17.4,
+        "score": 17.6,
         "rating": "extreme fear"
       },
       {
@@ -26,7 +26,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Put/Call Options",
-        "score": 88,
+        "score": 83.6,
         "rating": "extreme greed"
       },
       {
@@ -488,12 +488,12 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-29",
-        "score": 49.8,
+        "score": 49.2,
         "rating": "neutral"
       },
       {
         "date": "2026-12-29",
-        "score": 49.8,
+        "score": 49.2,
         "rating": "neutral"
       }
     ]
