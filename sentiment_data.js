@@ -1,12 +1,12 @@
 window.SENTIMENT_DATA = {
-  "updated": "2027-01-01T03:28:51Z",
+  "updated": "2027-01-01T18:41:16Z",
   "fear_greed": {
-    "score": 40.8,
+    "score": 40.7,
     "rating": "fear",
-    "timestamp": "2026-12-31T23:59:57+00:00",
-    "previous_close": 44.4,
+    "timestamp": "2027-01-01T01:00:00+00:00",
+    "previous_close": 40.8,
     "previous_1_week": 52.4,
-    "previous_1_month": 30.0,
+    "previous_1_month": 32.5,
     "previous_1_year": 43.3,
     "sub_indicators": [
       {
@@ -36,7 +36,7 @@ window.SENTIMENT_DATA = {
       },
       {
         "name": "Junk Bond Demand",
-        "score": 16.8,
+        "score": 16.2,
         "rating": "extreme fear"
       },
       {
@@ -46,11 +46,6 @@ window.SENTIMENT_DATA = {
       }
     ],
     "history": [
-      {
-        "date": "2026-08-27",
-        "score": 57.3,
-        "rating": "greed"
-      },
       {
         "date": "2026-08-28",
         "score": 53.7,
@@ -488,12 +483,17 @@ window.SENTIMENT_DATA = {
       },
       {
         "date": "2026-12-31",
-        "score": 40.8,
+        "score": 40.7,
         "rating": "fear"
       },
       {
-        "date": "2026-12-31",
-        "score": 40.8,
+        "date": "2027-01-01",
+        "score": 40.7,
+        "rating": "fear"
+      },
+      {
+        "date": "2027-01-01",
+        "score": 40.7,
         "rating": "fear"
       }
     ]
